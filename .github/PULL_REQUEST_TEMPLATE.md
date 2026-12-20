@@ -1,5 +1,0 @@
-## Description
-
-## Motivation
-
-## Additional Context

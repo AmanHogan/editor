@@ -1,8 +1,0 @@
-{
-	"files.exclude": {
-		"**/node_modules": true
-	},
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"editor.formatOnSave": true,
-	"rust-analyzer.linkedProjects": [".\\src-tauri\\Cargo.toml"]
-}
